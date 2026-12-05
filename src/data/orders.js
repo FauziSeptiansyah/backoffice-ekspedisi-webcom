@@ -1,0 +1,83 @@
+export const orderStatus = {
+  baru: { label: 'Baru', tone: 'blue' },
+  proses: { label: 'Diproses', tone: 'amber' },
+  dikirim: { label: 'Dikirim', tone: 'violet' },
+  selesai: { label: 'Selesai', tone: 'green' },
+  batal: { label: 'Dibatalkan', tone: 'red' },
+}
+
+export const orders = [
+  {
+    id: 'NEX-24081',
+    customer: 'Dewi Anggraini',
+    service: 'Pindahan Rumah',
+    route: 'Depok → Bandung',
+    date: '2026-09-02',
+    amount: 1850000,
+    status: 'proses',
+  },
+  {
+    id: 'NEX-24080',
+    customer: 'Budi Santoso',
+    service: 'Ekspedisi Antar Kota',
+    route: 'Jakarta → Surabaya',
+    date: '2026-09-02',
+    amount: 620000,
+    status: 'dikirim',
+  },
+  {
+    id: 'NEX-24079',
+    customer: 'PT Cipta Karya',
+    service: 'Pindahan Kantor',
+    route: 'Depok → Jakarta Selatan',
+    date: '2026-09-01',
+    amount: 4200000,
+    status: 'baru',
+  },
+  {
+    id: 'NEX-24078',
+    customer: 'Siti Rahma',
+    service: 'Sewa Truk & Packing',
+    route: 'Bogor → Depok',
+    date: '2026-08-31',
+    amount: 980000,
+    status: 'selesai',
+  },
+  {
+    id: 'NEX-24077',
+    customer: 'Andra Wijaya',
+    service: 'Pengiriman Antar Pulau',
+    route: 'Jakarta → Makassar',
+    date: '2026-08-30',
+    amount: 3150000,
+    status: 'selesai',
+  },
+  {
+    id: 'NEX-24076',
+    customer: 'Rina Kusuma',
+    service: 'Pindahan Apartemen',
+    route: 'Tangerang → Depok',
+    date: '2026-08-29',
+    amount: 1450000,
+    status: 'batal',
+  },
+  {
+    id: 'NEX-24075',
+    customer: 'Fajar Nugroho',
+    service: 'Cargo & Pergudangan',
+    route: 'Depok → Semarang',
+    date: '2026-08-28',
+    amount: 2750000,
+    status: 'dikirim',
+  },
+]
+
+export const revenueTrend = [
+  { month: 'Mar', pindahan: 42, ekspedisi: 28 },
+  { month: 'Apr', pindahan: 48, ekspedisi: 31 },
+  { month: 'Mei', pindahan: 45, ekspedisi: 36 },
+  { month: 'Jun', pindahan: 52, ekspedisi: 40 },
+  { month: 'Jul', pindahan: 61, ekspedisi: 44 },
+  { month: 'Ags', pindahan: 58, ekspedisi: 49 },
+  { month: 'Sep', pindahan: 66, ekspedisi: 53 },
+]

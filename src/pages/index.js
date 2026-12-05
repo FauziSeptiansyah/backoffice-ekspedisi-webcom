@@ -1,0 +1,7 @@
+export { default as Dashboard } from './Dashboard'
+export { default as Orders } from './Orders'
+export { default as Services } from './Services'
+export { default as Fleet } from './Fleet'
+export { default as Customers } from './Customers'
+export { default as Gallery } from './Gallery'
+export { default as Settings } from './Settings'
